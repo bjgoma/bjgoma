@@ -167,7 +167,9 @@ footer {
 
 .bottom-links:hover, .bottom-links:focus {
     background-color: #E1AA7D;
-    color: black
+    color: black;
+    text-decoration: underline;
+
 }
 
 .top-links {
@@ -185,7 +187,9 @@ footer {
 
 .top-links:hover, .top-links:focus {
     background-color: #E1AA7D;
-    color: black
+    color: black;
+    text-decoration: underline;
+
 }
 
 #reserve-link-button {
