@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/styles.css">
+    <title>My A5 Webpage</title>
+</head>
+<body>
+    <nav class="navbar">
+        <img id="logo" src="../images/logo.png" alt="An image of the restaurant logo.">
+        <ul class="nav-links-nav">
+            <a class="top-links" href="../index.html">Home</a>
+            <a class="top-links" href="../Menu/menu.html"> Menu</a>
+            <a class="top-links" id="reserve-link-button" href="./reserve.html">Reserve</a>
+        </ul>
+    </nav>
+    
+    <h1 id="reserve-title">Reserve</h1>
+    <h2 id="reserve-text">Thank you for considering us for your upcoming evening. Please share your details in the form below to reserve your table, and we look forward to welcoming you.</h2>
+    <img id="reserve-img" src="../images/reserve-table.jpg" alt="An image of a prepared dining table with menus, glasses, and silverware spread around the table.">
+    <form>
+        <label for="full-name">Full Name</label>
+        <input type="text" id="full-name" name="name" placeholder="Enter your name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="(800)-123-4567" required>
+        <label for="guests">How Many People?</label>
+        
+        <select id="guests" name="guests" required>
+            <option value="" >Select party size</option>
+            <option value="1">1 Person</option>
+            <option value="2">2 People</option>
+            <option value="3">3 People</option>
+            <option value="4+">4+ People</option>
+        </select>
+        <label for="notes">Notes/Comments/Special Requests</label>
+        <textarea id="notes" name="notes" rows="2" placeholder="Allergies, preferences, concerns, events, or needs..."></textarea>
+        <button type="submit" id="submit-form">Reserve Table</button>
+    </form>
+    <footer>
+        <ul class="nav-links-foot">
+            <a class="bottom-links" href="../index.html">Home</a>
+            <a class="bottom-links" href="../Menu/menu.html"> Menu</a>
+            <a class="bottom-links" id="reserve-link-button" href="./reserve.html">Reserve</a>
+        </ul>
+    </footer>
+    <main></main>
+</body>
